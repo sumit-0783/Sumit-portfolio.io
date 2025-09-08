@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumit Prasad | Electrical Engineer</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .glow {
+            text-shadow: 0 0 10px rgba(56, 189, 248, 0.7), 
+                         0 0 20px rgba(56, 189, 248, 0.5),
+                         0 0 30px rgba(56, 189, 248, 0.3);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px rgba(56, 189, 248, 0.7), 
+                             0 0 20px rgba(56, 189, 248, 0.5),
+                             0 0 30px rgba(56, 189, 248, 0.3);
+            }
+            to {
+                text-shadow: 0 0 15px rgba(56, 189, 248, 0.8), 
+                             0 0 25px rgba(56, 189, 248, 0.6),
+                             0 0 35px rgba(56, 189, 248, 0.4);
+            }
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+        .profile-img {
+            border: 4px solid #38bdf8;
+            transition: all 0.3s ease;
+        }
+        .profile-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.5),
+                       0 0 30px rgba(56, 189, 248, 0.3);
+        }
+        .card {
+            transition: all 0.3s ease;
+            background-color: #1e293b;
+            border: 1px solid #334155;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2),
+                       0 0 15px rgba(56, 189, 248, 0.3);
+            border-color: #38bdf8;
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #38bdf8;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .pop-text {
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        .pop-text:hover {
+            transform: scale(1.05);
+            text-shadow: 0 0 10px rgba(56, 189, 248, 0.7), 
+                         0 0 20px rgba(56, 189, 248, 0.5);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(56, 189, 248, 0.4),
+                       0 0 10px rgba(56, 189, 248, 0.3);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-sm border-b border-slate-800">
+        <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold text-sky-400 glow">Sumit Prasad</a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="nav-link text-slate-300 hover:text-white">About</a>
+                    <a href="#education" class="nav-link text-slate-300 hover:text-white">Education</a>
+                    <a href="#services" class="nav-link text-slate-300 hover:text-white">Services</a>
+                    <a href="#projects" class="nav-link text-slate-300 hover:text-white">Projects</a>
+                    <a href="#certificates" class="nav-link text-slate-300 hover:text-white">Certificates</a>
+                    <a href="#contact" class="nav-link text-slate-300 hover:text-white">Contact</a>
+                </div>
+                <button class="md:hidden text-slate-300">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <!-- Hero Section -->
+        <section class="flex flex-col md:flex-row items-center justify-between gap-12 mb-24">
+            <div class="md:w-1/2" data-aos="fade-right">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">
+                    <span class="pop-text">Hi, I'm</span> <span class="pop-text text-sky-400">Sumit Prasad</span>
+                </h1>
+                <p class="text-xl text-slate-300 mb-8">
+                    Electrical Engineering student passionate about circuit designs,electrical machines and renewable electrical energy solutions.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#projects" class="btn-primary px-6 py-3 rounded-full font-medium text-white">
+                        View Projects
+                    </a>
+                    <a href="#contact" class="px-6 py-3 rounded-full font-medium border border-sky-400 text-sky-400 hover:bg-sky-400/10">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center" data-aos="fade-left">
+                <img src="https://i.postimg.cc/wM4JqHNS/Whats-App-Image-2025-09-07-at-00-30-56-66470b23.jpg" alt="Sumit Prasad" class="profile-img w-64 h-64 object-cover rounded-full">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="mb-24" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-8 text-center text-sky-400 glow">About Me</h2>
+            <div class="bg-slate-800/50 p-8 rounded-xl">
+                <p class="text-lg text-slate-300 leading-relaxed">
+                    An Electrical Engineering student with a keen interest in circuit boards analysis, electrical instruments designing and having some knowledge on tech and digital tools handling.Always eager to brush-up my skills in operation of solving various kind of electrical machine problems in different renewable and non-renewable energy generating sectors.
+                </p>
+                <div class="mt-8">
+                    <h3 class="text-xl font-semibold mb-4 text-slate-200">Skills & Tools</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-slate-700 rounded-full text-slate-200">AutoCAD Electrical</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-full text-slate-200">MATLAB</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-full text-slate-200">PSpice/PSIM</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-full text-slate-200">C Programming</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-full text-slate-200">Java</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-full text-slate-200">Circuit Design</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="mb-24" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-8 text-center text-sky-400 glow">Area of interest</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="card p-6 rounded-xl">
+                    <div class="bg-sky-400/10 p-4 rounded-lg mb-4 inline-block">
+                        <i data-feather="cpu" class="text-sky-400 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Circuit Design</h3>
+                    <p class="text-slate-400">Custom circuit board design and analysis for various electrical applications.</p>
+                </div>
+                <div class="card p-6 rounded-xl">
+                    <div class="bg-sky-400/10 p-4 rounded-lg mb-4 inline-block">
+                        <i data-feather="zap" class="text-sky-400 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Machine operations</h3>
+                    <p class="text-slate-400">operating various kind of elctrical machine and handeling.</p>
+                </div>
+                <div class="card p-6 rounded-xl">
+                    <div class="bg-sky-400/10 p-4 rounded-lg mb-4 inline-block">
+                        <i data-feather="code" class="text-sky-400 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Software Solutions</h3>
+                    <p class="text-slate-400">Programming and simulation using MATLAB, PSpice, and other tools like C and java.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="mb-24" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-8 text-center text-sky-400 glow">Education</h2>
+            <div class="space-y-6">
+                <div class="card p-6 rounded-xl">
+                    <div class="flex items-start">
+                        <div class="bg-sky-400/10 p-3 rounded-lg mr-4">
+                            <i data-feather="book" class="text-sky-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold">B.Tech in Electrical Engineering</h3>
+                            <p class="text-slate-400">Asansol Engineering College • 2023 - Present</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card p-6 rounded-xl">
+                    <div class="flex items-start">
+                        <div class="bg-sky-400/10 p-3 rounded-lg mr-4">
+                            <i data-feather="book-open" class="text-sky-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold">Higher Secondary Education</h3>
+                            <p class="text-slate-400">Asansol Collegiate School • 2021 - 2023</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card p-6 rounded-xl">
+                    <div class="flex items-start">
+                        <div class="bg-sky-400/10 p-3 rounded-lg mr-4">
+                            <i data-feather="award" class="text-sky-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold">Higher Education</h3>
+                            <p class="text-slate-400">Asansol Collegiate School • 2021</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="mb-24" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-8 text-center text-sky-400 glow">Notable Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <div class="card p-6 rounded-xl">
+                    <div class="bg-slate-700 rounded-lg h-40 mb-4 overflow-hidden relative group">
+                        <img src="https://i.postimg.cc/7YmGyx49/rc-car-project-B4n7-DRh2.jpg" alt="RC Controller Car" class="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-110">
+                        <div class="absolute inset-0 bg-sky-400/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">RC Controller Car</h3>
+                    <p class="text-slate-400 mb-4">
+                        A Bluetooth module operated car controlled by Arduino signals from user input. 
+                        Features include:
+                        <ul class="list-disc pl-5 mt-2 text-slate-400">
+                            <li>Bluetooth HC-05 module for wireless control</li>
+                            <li>Arduino Uno as the main controller</li>
+                            <li>L293D motor driver IC</li>
+                            <li>4 DC motors with wheels</li>
+                            <li>Battery power source</li>
+                            <li>Android app for control interface</li>
+                        </ul>
+                    </p>
+                    <div class="flex justify-between items-center mt-8 pt-4 border-t border-slate-700">
+                        <span class="text-xs px-3 py-1 bg-sky-400/20 text-sky-400 rounded-full">Certificate Awarded</span>
+                        <a href="#" class="text-sky-400 hover:text-sky-300 flex items-center">
+                            Learn more <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card p-6 rounded-xl">
+                    <div class="bg-slate-700 rounded-lg h-40 mb-4 overflow-hidden relative group">
+                        <img src=https://i.postimg.cc/C55ZkVNS/Whats-App-Image-2025-09-09-at-01-13-49-acd0c6cc.jpgalt="Motorcycle Safety Device" class="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-110">
+                        <div class="absolute inset-0 bg-sky-400/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Motorcycle Safety Device</h3>
+                    <p class="text-slate-400 mb-4">
+                        A safety device that prevents motorcycle ignition without wearing helmet.
+                        Features include:
+                        <ul class="list-disc pl-5 mt-2 text-slate-400">
+                            <li>Transmitter circuit in helmet with RF module</li>
+                            <li>Receiver circuit in bike ignition system</li>
+                            <li>Prevents engine start if helmet is not worn</li>
+                            <li>Encrypted RF signal for security</li>
+                            <li>Low power consumption design</li>
+                            <li>Compact and weatherproof casing</li>
+                        </ul>
+                    </p>
+                    <div class="flex justify-between items-center mt-8 pt-4 border-t border-slate-700">
+                        <span class="text-xs px-3 py-1 bg-sky-400/20 text-sky-400 rounded-full">Certificate Awarded</span>
+                        <a href="#" class="text-sky-400 hover:text-sky-300 flex items-center">
+                            Learn more <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="card p-6 rounded-xl">
+                    <div class="bg-slate-700 rounded-lg h-40 mb-4 overflow-hidden relative group">
+                        <img src=https://i.postimg.cc/QxS5F0JX/Whats-App-Image-2025-09-09-at-01-07-25-8a214469.jpg alt="Energy Generator from Junk" class="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-110">
+                        <div class="absolute inset-0 bg-sky-400/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <div class="absolute top-2 right-2 bg-yellow-500 text-xs px-2 py-1 rounded-full font-bold">ONGOING</div>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Energy Generator from Junk</h3>
+                    <p class="text-slate-400 mb-4">
+                        Converts waste heat into usable electricity using thermoelectric modules.
+                        Features include:
+                        <ul class="list-disc pl-5 mt-2 text-slate-400">
+                            <li>Thermoelectric generator modules (TEG)</li>
+                            <li>Heat collection from burning waste materials</li>
+                            <li>Voltage regulation circuit</li>
+                            <li>Energy storage in lead-acid batteries</li>
+                            <li>Can power small household appliances</li>
+                            <li>Eco-friendly waste-to-energy conversion</li>
+                        </ul>
+                    </p>
+                    <div class="flex justify-between items-center mt-8 pt-4 border-t border-slate-700">
+                        <span class="text-xs px-3 py-1 bg-sky-400/20 text-sky-400 rounded-full"></span>
+                        <a href="#" class="text-sky-400 hover:text-sky-300 flex items-center">
+                            Learn more <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="mb-24" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-8 text-center text-sky-400 glow">Certificates</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="card p-6 rounded-xl">
+                    <div class="bg-slate-700 rounded-lg overflow-hidden relative group">
+                        <img src="https://i.postimg.cc/8khVHvqf/Whats-App-Image-2025-09-08-at-00-55-50-6709675a.jpg" alt="Certificate" class="w-full h-full object-contain transition-transform duration-300 ease-out group-hover:scale-105">
+                        <div class="absolute inset-0 bg-sky-400/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h3 class="text-xl font-semibold mb-2"></h3>
+                        <p class="text-slate-400"></p>
+                    </div>
+                </div>
+                <div class="card p-6 rounded-xl">
+                    <div class="bg-slate-700 rounded-lg overflow-hidden relative group">
+                        <img src="https://i.postimg.cc/VNL6ygPh/Whats-App-Image-2025-09-08-at-00-55-49-1550bb73.jpg" alt="Certificate" class="w-full h-full object-contain transition-transform duration-300 ease-out group-hover:scale-105">
+                        <div class="absolute inset-0 bg-sky-400/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h3 class="text-xl font-semibold mb-2"></h3>
+                        <p class="text-slate-400"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="mb-24" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-8 text-center text-sky-400 glow">Get In Touch</h2>
+            <div class="bg-slate-800/50 p-8 rounded-xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-slate-200">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <div class="bg-sky-400/10 p-3 rounded-lg mr-4">
+                                    <i data-feather="mail" class="text-sky-400"></i>
+                                </div>
+                                <div>
+                                    <p class="text-slate-400">Email</p>
+                                    <a href="mailto:sumitnd876@gmail.com" class="text-slate-200 hover:text-sky-400">sumitnd876@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="bg-sky-400/10 p-3 rounded-lg mr-4">
+                                    <i data-feather="phone" class="text-sky-400"></i>
+                                </div>
+                                <div>
+                                    <p class="text-slate-400">Phone</p>
+                                    <a href="tel:+916297846454" class="text-slate-200 hover:text-sky-400">+91 6297846454</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-slate-200">Send Me a Message</h3>
+                        <form class="space-y-4">
+                            <div>
+                                <input type="text" placeholder="Your Name" class="w-full px-4 py-3 bg-slate-700 border border-slate-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-400 focus:border-transparent">
+                            </div>
+                            <div>
+                                <input type="email" placeholder="Your Email" class="w-full px-4 py-3 bg-slate-700 border border-slate-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-400 focus:border-transparent">
+                            </div>
+                            <div>
+                                <textarea placeholder="Your Message" rows="4" class="w-full px-4 py-3 bg-slate-700 border border-slate-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-400 focus:border-transparent"></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary px-6 py-3 rounded-lg font-medium text-white w-full">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 py-8 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-slate-400 mb-4 md:mb-0">© 2023 Sumit Prasad. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-slate-400 hover:text-sky-400">
+                        <i data-feather="github"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-sky-400">
+                        <i data-feather="linkedin"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-sky-400">
+                        <i data-feather="twitter"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-sky-400">
+                        <i data-feather="instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+        
+        // Mobile menu toggle
+        document.querySelector('button[aria-label="Menu"]').addEventListener('click', function() {
+            const menu = document.querySelector('.mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
